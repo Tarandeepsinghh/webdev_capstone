@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef3f8;
+            color: #222;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #173b65;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+        }
+
+        section {
+            display: block;
+        }
+
+        .profile-card {
+            width: 320px;
+            height: 320px;
+            padding: 20px;
+            margin: 20px auto;
+            border: 2px solid #173b65;
+            background-color: white;
+            text-align: center;
+        }
+
+        .profile-card img {
+            border: 2px solid #173b65;
+        }
+
+        #skills, #goals {
+            background-color: white;
+            padding: 15px;
+            margin: 15px;
+            border: 1px solid #ccc;
+        }
+
+        span {
+            display: inline;
+            color: #173b65;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #173b65;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Student Profile</h1>
+        <nav>
+            <a href="#profile">Profile</a>
+            <a href="#skills">Skills</a>
+            <a href="#goals">Goals</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="profile" class="profile-card">
+            <img src="https://i1.sndcdn.com/avatars-000274035318-sr7zpb-t500x500.jpg" alt="Student photo"
+                 width="120" height="120"
+                 title="Student Photo">
+            <h2>Tarandeep Singh</h2>
+            <p>Course: BCA (AI &amp; Data Science)</p>
+            <p>I am a student interested in programming,
+               data analytics and web development.</p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>Python</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Data Analysis</li>
+            </ul>
+        </section>
+
+        <section id="goals">
+            <h2>Career and Learning Goals</h2>
+            <ol>
+                <li>Improve programming skills</li>
+                <li>Learn data analytics</li>
+                <li>Build practical projects</li>
+                <li>Prepare for a data career</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student Profile Page</p>
+    </footer>
+</body>
+</html>
